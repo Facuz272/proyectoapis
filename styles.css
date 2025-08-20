@@ -1,0 +1,55 @@
+/*
+ * Este archivo CSS define los estilos visuales de la página web.
+ * 
+ * - body: Centra el contenido de la página y aplica una fuente predeterminada.
+ * - .logo: Ajusta el tamaño y el margen inferior del logo.
+ * - input: Estiliza el campo de entrada de texto con bordes redondeados y efectos al enfocarse.
+ * - button: Define el tamaño, el espaciado y la posición de los botones.
+ * - #toggleMode: Estiliza el botón para alternar entre modo oscuro y claro.
+ * - .dark-mode: Aplica un esquema de colores oscuros al fondo y texto.
+ */
+
+/* Para centrar la pagina */
+body {
+    text-align: center;
+    margin-top: 200px;
+    font-family: Arial;
+}
+
+.logo {
+    width: 300px;
+    margin-bottom: 30px;
+}
+
+input {
+    width: 400px;
+    height: 40px;
+    font-size: 16px;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 20px;
+}
+
+input:focus {
+    border-color: #4285f4;
+    outline: none;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* Botón para alternar modo */
+#toggleMode {
+    font-size: 20px;
+    float: right;
+    margin: 10px;
+}
+
+/* Modo oscuro */
+.dark-mode {
+    background-color: black;
+    color: white;
+}
